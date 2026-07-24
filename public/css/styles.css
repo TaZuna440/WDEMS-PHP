@@ -1,0 +1,396 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+:root {
+    --green: #23c552;
+    --green-dark: #1aa843;
+    --bg: #161616;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--bg);
+    position: relative;
+    overflow-x: hidden;
+}
+
+.bg-shape {
+    position: absolute;
+    background: var(--green);
+    z-index: 0;
+}
+
+.bg-shape.one {
+    width: 160px;
+    height: 260px;
+    left: -70px;
+    bottom: -60px;
+    transform: skewX(-18deg);
+    opacity: 0.95;
+}
+
+.bg-shape.two {
+    width: 90px;
+    height: 180px;
+    left: 70px;
+    bottom: -90px;
+    transform: skewX(-18deg);
+    opacity: 0.7;
+}
+
+main {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(48px, 8vw, 110px);
+    padding: 40px 24px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    min-width: 320px;
+}
+
+.logo-mark {
+    position: relative;
+    width: 84px;
+    height: 84px;
+    flex-shrink: 0;
+}
+
+.logo-mark span {
+    position: absolute;
+    width: 28px;
+    height: 38px;
+    transform: skewX(-18deg);
+    border-radius: 2px;
+}
+
+.logo-mark .bar-white {
+    top: 0;
+    left: 26px;
+    background: #ffffff;
+}
+
+.logo-mark .bar-green-1 {
+    top: 26px;
+    left: 0;
+    background: var(--green);
+}
+
+.logo-mark .bar-green-2 {
+    top: 26px;
+    left: 26px;
+    background: var(--green);
+}
+
+.brand-text h1 {
+    color: #ffffff;
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.brand-text p {
+    color: var(--green);
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 4px 0 0;
+    white-space: nowrap;
+}
+
+.card {
+    background: var(--green);
+    width: min(92vw, 360px);
+    border-radius: 24px;
+    padding: 32px 34px 36px;
+    box-shadow: 0 12px 56px rgba(35, 197, 82, 0.35);
+}
+
+.card h2 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 0 0 22px;
+}
+
+.message {
+    background: #ffffff;
+    color: #b71c1c;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 12.5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.message.success {
+    color: #1f7a3f;
+}
+
+.error-box {
+    background: #ffffff;
+    color: #b71c1c;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 12.5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.field {
+    position: relative;
+    margin-bottom: 14px;
+}
+
+.field svg {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 15px;
+    stroke: #8a8a8a;
+}
+
+.field input {
+    width: 100%;
+    padding: 14px 16px 14px 40px;
+    border: none;
+    border-radius: 22px;
+    font-size: 0.95rem;
+    outline: none;
+    font-weight: 500;
+    color: #222;
+}
+
+.field input::placeholder {
+    color: #8a8a8a;
+}
+
+.field input:focus {
+    box-shadow: 0 0 0 2px var(--green-dark);
+}
+
+.forgot-link {
+    display: block;
+    text-align: center;
+    margin-top: 14px;
+    color: #1a5dff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.help-box {
+    display: none;
+    background: #ffffff;
+    color: #1f3d2e;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 12.5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 22px;
+    background: #101010;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background: #000000;
+}
+
+.btn-logout {
+    width: 100%;
+    margin-top: 10px;
+    padding: 11px;
+    border: none;
+    border-radius: 22px;
+    background: #ffffff;
+    color: #101010;
+    font-weight: 700;
+    font-size: 1.01rem;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: #f2f2f2;
+}
+
+.helper-text {
+    display: block;
+    color: #eafff0;
+    font-size: 0.72rem;
+    margin: 0 0 14px 4px;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 18px 4px;
+    color: #eafff0;
+    font-size: 0.78rem;
+}
+
+.checkbox-row input {
+    width: auto;
+    margin: 0;
+}
+
+.mode-switch {
+    display: flex;
+    gap: 10px;
+    margin: 0 0 18px;
+}
+
+.mode-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.mode-btn.active {
+    background: #ffffff;
+    color: #101010;
+}
+
+.mode-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.card-admin {
+    background: var(--green);
+    width: min(92vw, 460px);
+    border-radius: 24px;
+    padding: 26px 28px 28px;
+    box-shadow: 0 12px 56px rgba(35, 197, 82, 0.35);
+}
+
+.card-admin h2 {
+    display: none;
+}
+
+.card-staff {
+    background: var(--green);
+    width: min(92vw, 380px);
+    border-radius: 24px;
+    padding: 30px 32px 34px;
+    box-shadow: 0 12px 56px rgba(35, 197, 82, 0.35);
+    text-align: center;
+}
+
+.card-staff h1 {
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 0 0 18px;
+}
+
+.card-staff p {
+    color: #ffffff;
+    font-size: 1rem;
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+.card-staff strong {
+    color: #101010;
+}
+
+footer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 18px 10px 22px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 6px;
+}
+
+.footer-links a {
+    color: #cfcfcf;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.footer-copy {
+    color: #7a7a7a;
+    font-size: 0.7rem;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    main {
+        gap: 30px;
+        padding: 30px 20px;
+    }
+
+    .brand {
+        display: none;
+    }
+}
+
+@media (max-width: 620px) {
+    main {
+        gap: 32px;
+    }
+
+    .brand {
+        flex-direction: column;
+        text-align: center;
+    }
+}
